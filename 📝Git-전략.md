@@ -2,11 +2,38 @@
 
 - 브랜치는 `3개의 종류`를 활용한다.
     - main(배포용 브랜치)
-    - dev(개발 통합용 브랜치)
-    - feature(기능 개발용 브랜치)
-        - `feature-#5-login-api`
+    - dev(스토리 통합용 브랜치)
+    - 태스크 통합용 브랜치
+        - `story-login`
+    - 태스크 구현 브랜치
+        - `task-#5-login-api`
         - `bugfix-#6-login-error`
         - `refactor-#7-login-logic`
+
+```mermaid
+gitGraph
+    commit
+    branch dev
+    commit
+    branch story-login
+    checkout story-login
+    commit
+    branch "task-#5-login-button"
+    commit
+    commit
+    checkout story-login
+    merge "task-#5-login-button"
+    branch "task-#6-logout-button"
+    checkout "task-#6-logout-button"
+    commit
+    commit
+    checkout "story-login"
+    merge "task-#6-logout-button"
+    checkout dev
+    merge story-login
+    checkout main
+    merge dev
+```
 
 ## 커밋 컨벤션
 
