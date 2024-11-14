@@ -2,11 +2,10 @@
 
 - 브랜치는 `3개의 종류`를 활용한다.
     - main(배포용 브랜치)
-    - dev(스토리 통합용 브랜치)
-    - 태스크 통합용 브랜치
-        - `story-login`
+    - dev(태스크 통합용 브랜치)
     - 태스크 구현 브랜치
         - `task-#5-login-api`
+        - `task-#11#12-image-pull-page`
         - `bugfix-#6-login-error`
         - `refactor-#7-login-logic`
 
@@ -15,25 +14,33 @@ gitGraph
     commit
     branch dev
     commit
-    branch story-login
-    checkout story-login
-    commit
     branch "task-#5-login-button"
+    checkout "task-#5-login-button"
     commit
     commit
-    checkout story-login
+    checkout dev
     merge "task-#5-login-button"
     branch "task-#6-logout-button"
     checkout "task-#6-logout-button"
     commit
     commit
-    checkout "story-login"
-    merge "task-#6-logout-button"
     checkout dev
-    merge story-login
+    merge "task-#6-logout-button"
     checkout main
     merge dev
 ```
+
+<details>
+<summary>cf>deprecated branch(더이상 사용하지 않습니다)</summary>
+<div markdown="1">
+
+- 태스크 통합용 브랜치
+    - `story-login`
+
+</div>
+</details>
+
+<br>
 
 ## 커밋 컨벤션
 
@@ -83,6 +90,7 @@ gitGraph
 ## 기능 개요
 
 > 추가하려는 기능에 대해 간결하게 설명해주세요
+> issue 번호를 걸어주세요
 
 ## 작업 상세 내용
 
