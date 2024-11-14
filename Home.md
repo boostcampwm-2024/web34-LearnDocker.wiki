@@ -51,7 +51,7 @@
 
 ### 💡 **그룹 회고**
 
-> 매 주 팀원들이 잘한 점과 개선할 점을 돌아봅니다.
+> 매주 팀원들이 잘한 점과 개선할 점을 돌아봅니다.
 
 - [🤼‍♂️ 그룹 회고](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0#-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
