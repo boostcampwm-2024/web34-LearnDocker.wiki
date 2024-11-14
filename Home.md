@@ -17,7 +17,8 @@
 > 
 
 [📄 Learn Docker 기획서](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-[Learn Docker 기술스택](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+
+[⚙ Learn Docker 기술스택](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 ### **🤝** 팀 문화
 
@@ -25,11 +26,11 @@
 저희 팀만의 그라운드 룰, 코딩 컨벤션, Git 전략에 대해서 살펴보세요!
 > 
 
-[우리의 그라운드 룰](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%E2%9C%94%EC%9A%B0%EB%A6%AC%EC%9D%98-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+[✔ 우리의 그라운드 룰](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%E2%9C%94%EC%9A%B0%EB%A6%AC%EC%9D%98-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-[코딩 컨벤션](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%F0%9F%93%95%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+[📕 코딩 컨벤션](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%F0%9F%93%95%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-[Git 전략](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%F0%9F%93%9DGit-%EC%A0%84%EB%9E%B5)
+[📝 Git 전략](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%F0%9F%93%9DGit-%EC%A0%84%EB%9E%B5)
 
 ### **📆** 회의록
 
@@ -37,7 +38,7 @@
 프로젝트 기획, 문제 상황, 협의 등 의사 결정 사항들을 살펴보세요!
 > 
 
-[회의록](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+[📙 회의록](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### **📖** 학습 기록
 
@@ -51,7 +52,7 @@
 각각의 팀원이 어떤 고민을 하고 어떻게 개발을 진행하는지 확인해보세요!
 > 
 
-[개발 기록](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D#-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D)
+[📑 개발 기록](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D#-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D)
 
 ### **🏃** 데일리 스크럼
 
@@ -59,7 +60,7 @@
 각각의 팀원들이 어떻게 계획을 수립해왔는지 살펴보세요!
 > 
 
-[데일리 스크럼](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+[📝 데일리 스크럼](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### **💡** 그룹 회고
 
@@ -67,15 +68,15 @@
 매 주 달라지는 저희의 개선점들을 확인해보세요!
 > 
 
-[그룹 회고](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0#-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+[🤼‍♂️ 그룹 회고](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0#-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
-### 멘토링 일지
+### 📔 멘토링 일지
 
 > 멘토님께서 해주신 소중한 피드백들을 기록합니다.
 더 전문적인 시선으로 받은 피드백에 대해서 한번 살펴보세요!
 > 
 
-[멘토링 일지](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+[🧐 멘토링 일지](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 
 ## 팀원 소개
 
