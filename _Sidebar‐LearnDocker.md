@@ -118,14 +118,15 @@
 
 </div>
 </details>
+
+<details>
 <summary>4주차</summary>
 <div markdown="1">
 
 - [[[4주차] 1일 데일리 스크럼 (2024‐11‐18)|[4주차] 1일 데일리 스크럼 (2024‐11‐18)]]
 
 </div>
-
-<details>
+</details>
 
 ## 💡 그룹 회고
 
