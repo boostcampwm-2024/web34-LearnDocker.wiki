@@ -45,6 +45,15 @@
 </div>
 </details>
 
+<details>
+<summary>4주차</summary>
+<div markdown="1">
+
+- [[[4주차] 팀 회의(2024‐11‐18)|[2024‐11‐18] 팀 회의]]
+
+</div>
+</details>
+
 ## 📖 학습 기록
 
 - [[[1주 3일차 ‐ J048 김영관] 학습 일지(Docker구조 Test구축)|[1주-3일차-‐-J048-김영관]--학습-일지(Docker구조-Test구축)]]
