@@ -114,6 +114,7 @@
 - [[[3주 6일차 ‐ J114 박세환] NCP 요금 계산|개발기록_J114박세환_3주6일차_NCP-요금-계산]]
 - [[[3주 7일차 ‐ J114 박세환] 배포 환경에서 로그 파일로 남기기|개발기록_J114박세환_3주7일차_logrotate-on-production-server]]
 - [[[4주 6일차 ‐ J114 박세환] 개발용 React-Vite 서버와 Nestjs 서버 동시에 띄우기|개발기록_J114박세환_4주6일차_개발용-React--Vite-서버와-Nestjs-서버-동시에-띄우기]]
+- [[[5주 3일차 ‐ J114 박세환] DinD 컨테이너에서 docker daemon이 실행되기까지 17초 걸리는 문제|개발기록_J114박세환_5주3일차---dockerd-startup-delayed-for-17-seconds]]
 
 ## 💻 [두종] 개발 기록
 
