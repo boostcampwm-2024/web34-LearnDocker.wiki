@@ -14,14 +14,7 @@
 ## 📚 **Learn Docker Wiki의 주요 콘텐츠**
 
 ## **기술적 도전**
-### docker 실행 가능한 격리된 환경 제공
-- ReadMe 보다는 자세하지만 개별 wiki 보다는 가벼운 설명
-- 더 자세한 것은 개발기록 보세요
-
-
-
-
-| 기술적 도전들 | 관련 개발 기록 |
+| 핵심 경험 | 관련 개발 기록 |
 |--------|----------|
 |docker 실행 가능한 격리된 환경 제공| [link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/docker-%EC%8B%A4%ED%96%89-%EA%B0%80%EB%8A%A5%ED%95%9C-%EA%B2%A9%EB%A6%AC%EB%90%9C-%ED%99%98%EA%B2%BD-%EC%A0%9C%EA%B3%B5)|
 |악의적인 명령어 필터링|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%95%85%EC%9D%98%EC%A0%81%EC%9D%B8-%EB%AA%85%EB%A0%B9%EC%96%B4-%ED%95%84%ED%84%B0%EB%A7%81)|
