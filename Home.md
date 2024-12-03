@@ -6,9 +6,38 @@
 
 **Learn Docker Wiki에서는 프로젝트의 기획, 팀 문화, 개발 과정 등을 기록하며, 프로젝트의 진화 과정을 살펴볼 수 있습니다.**
 
+
+
+
 ---
 
 ## 📚 **Learn Docker Wiki의 주요 콘텐츠**
+
+## **기술적 도전**
+### docker 실행 가능한 격리된 환경 제공
+- ReadMe 보다는 자세하지만 개별 wiki 보다는 가벼운 설명
+- 더 자세한 것은 개발기록 보세요
+
+
+
+
+| 기술적 도전들 | 관련 개발 기록 |
+|--------|----------|
+|docker 실행 가능한 격리된 환경 제공| [link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/docker-%EC%8B%A4%ED%96%89-%EA%B0%80%EB%8A%A5%ED%95%9C-%EA%B2%A9%EB%A6%AC%EB%90%9C-%ED%99%98%EA%B2%BD-%EC%A0%9C%EA%B3%B5)|
+|악의적인 명령어 필터링|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%95%85%EC%9D%98%EC%A0%81%EC%9D%B8-%EB%AA%85%EB%A0%B9%EC%96%B4-%ED%95%84%ED%84%B0%EB%A7%81)|
+|시각화 설계 및 구현|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%8B%9C%EA%B0%81%ED%99%94)|
+|서버에서 사용자 데이터 관리|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC)|
+|17초 지연 이슈 해결|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/17%EC%B4%88-%EC%A7%80%EC%97%B0-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0)|
+|악성 docker image 다운로드 제한|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%95%85%EC%84%B1-docker-image-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EC%A0%9C%ED%95%9C)|
+|상호작용이 없는 사용자의 리소스 정리|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9%EC%9D%B4-%EC%97%86%EB%8A%94-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EC%A0%95%EB%A6%AC)|
+|만료된 세션에 대한 서버 리소스 정리|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%A7%8C%EB%A3%8C%EB%90%9C-%EC%84%B8%EC%85%98%EC%97%90-%EB%8C%80%ED%95%9C-%EC%84%9C%EB%B2%84-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EC%A0%95%EB%A6%AC)|
+|악의적 사용자의 연속 요청에 대한 리소스 관리|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EC%95%85%EC%9D%98%EC%A0%81-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%97%B0%EC%86%8D-%EC%9A%94%EC%B2%AD%EC%97%90-%EB%8C%80%ED%95%9C-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EB%A6%AC)|
+|다수의 컨테이너를 할당받으려는 악의적 사용자 차단|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%8B%A4%EC%88%98%EC%9D%98-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EB%A5%BC-%ED%95%A0%EB%8B%B9%EB%B0%9B%EC%9C%BC%EB%A0%A4%EB%8A%94-%EC%95%85%EC%9D%98%EC%A0%81-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B0%A8%EB%8B%A8)|
+|명령창에 나오는 알 수 없는 문자에 대한 처리|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/%EB%AA%85%EB%A0%B9%EC%B0%BD%EC%97%90-%EB%82%98%EC%98%A4%EB%8A%94-%EC%95%8C-%EC%88%98-%EC%97%86%EB%8A%94-%EB%AC%B8%EC%9E%90%EC%97%90-%EB%8C%80%ED%95%9C-%EC%B2%98%EB%A6%AC)|
+|joke 이미지 컨테이너 stop시 타임 아웃 나는 문제|[link](https://github.com/boostcampwm-2024/web34-LearnDocker/wiki/joke-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-stop%EC%8B%9C-%ED%83%80%EC%9E%84-%EC%95%84%EC%9B%83-%EB%82%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)|
+
+
+
 
 ### 🐳 **프로젝트 소개**
 
