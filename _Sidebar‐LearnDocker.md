@@ -92,12 +92,35 @@
 
 ## 📖 학습 기록
 
+<details>
+<summary>J034 김두종</summary>
+<div markdown="1">
+
+- [[[2주 2일차 ‐ J034 김두종] 학습 일지(React 기본 개념 학습)|[2주 2일차 ‐ J034 김두종] 학습 일지(React 기본 개념 학습)]]
+
+</div>
+</details>
+
+<details>
+<summary>J048 김영관</summary>
+<div markdown="1">
+
 - [[[1주 3일차 ‐ J048 김영관] 학습 일지(Docker구조 Test구축)|[1주-3일차-‐-J048-김영관]--학습-일지(Docker구조-Test구축)]]
 - [[[2주 2일차 - J048 김영관] 학습 일지(Tailwind적용법)|[2주 2일차 ‐ J048김영관] 학습일지(Tailwind적용법)]]
-- [[[2주 2일차 ‐ J034 김두종] 학습 일지(React 기본 개념 학습)|[2주 2일차 ‐ J034 김두종] 학습 일지(React 기본 개념 학습)]]
 - [[[3주 2일차 ‐ J048 김영관] 학습 일지(쉘 명령)|[3주 2일차 ‐ J048 김영관] 학습 일지(쉘 명령)]]
+
+</div>
+</details>
+
+<details>
+<summary>J278 홍규선</summary>
+<div markdown="1">
+
 - [[[4주 1일차 ‐ J278 홍규선] 학습 일지(초기 데이터 관리 방법 고민)|[4주 1일차 ‐ J278 홍규선] 학습 일지(초기 데이터 관리 방법 고민)]]
 - [[[4주 3일차 ‐ J278 홍규선] 학습 일지(docker api exec tty 옵션)|[4주 3일차 ‐ J278 홍규선] 학습 일지(docker api exec tty 옵션)]]
+
+</div>
+</details>
 
 
 ## 💻 [영관] 개발 기록
