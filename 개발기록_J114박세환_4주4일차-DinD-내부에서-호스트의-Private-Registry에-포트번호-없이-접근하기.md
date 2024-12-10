@@ -17,7 +17,7 @@ Docker Registry 주소 프록시하기 페이지에서 포트번호를 떼고 im
 172.17.0.1에 image pull 요청을 보내기 위해 취해야 할 조치가 2가지 있다.
 
 1. /etc/hosts
-    - `172.17.0.1 [learndocker.io](http://learndocker.io/)` 추가
+    - `172.17.0.1 learndocker.io` 추가
         - hostname이 learndocker.io 이면 172.17.0.1로 요청을 보내라는 뜻
         - 주의) hostname에 `.`이 들어가야 함, 자세한 내용은  `Docker Registry 주소 프록시하기, 호스트 컨테이너 포트포워딩하기 페이지` 참고
 2. /etc/docker/daemon.json
