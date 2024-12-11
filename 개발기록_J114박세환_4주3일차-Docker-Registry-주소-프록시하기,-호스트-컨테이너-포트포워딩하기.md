@@ -87,7 +87,9 @@ journalctl로 로그를 확인해보니, docker.io로 요청을 보내되, query
 
 이 이슈에 대한 Claude의 답변:
 
-```bash
+<details>
+<summary>Click Me!</summary>
+
 아하! 이런 동작의 차이가 나는 이유를 설명드릴게요:
 
 1. Docker CLI와 curl의 도메인 처리 방식이 다릅니다:
@@ -114,7 +116,8 @@ server_name learndocker.com;
 - 이는 Docker의 registry 주소 해석 규칙 때문입니다
 
 이제 이해가 되시나요? 😊
-```
+
+</details>
 
 정확한 이유는 CLI 소스코드를 봐야 알 것 같다.
 
