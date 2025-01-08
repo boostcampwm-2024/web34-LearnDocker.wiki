@@ -154,7 +154,7 @@ docker daemon이 실행되기까지 17초가 걸린거라면, docker daemon이 �
 
 - https://docs.docker.com/reference/cli/dockerd/
 
-`docker:dind` 이미지 소스코드를 찾아보면, entrypoint로 [`d](http://dockerd-entrypoint.sh)ockerd-entrypoint.sh` 파일을 실행시킨다.
+`docker:dind` 이미지 소스코드를 찾아보면, entrypoint로 `dockerd-entrypoint.sh` 파일을 실행시킨다.
 
 - https://github.com/docker-library/docker/blob/97331ed1dd7c07dd5aa852e01aa5deff5d2aed09/27/dind/Dockerfile#L102
 
