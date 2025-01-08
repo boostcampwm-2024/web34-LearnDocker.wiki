@@ -51,14 +51,13 @@ TCP 소켓을 열면 HTTP 요청을 보낼 수 있으며, HTTP API 목록은 [�
 호스트 Docker Daemon에 TCP 소켓을 열고, DinD 컨테이너의 Docker Daemon에 TCP 소켓을 열면 각각의 Daemon에 요청을 보낼 수 있음을 테스트하여 확인했다.
 
 **DinD 컨테이너 생성 시퀀스 다이어그램)**
-![image](https://github.com/user-attachments/assets/f5966984-d49f-4033-b405-916183977242)
+![image](https://github.com/user-attachments/assets/f6920cae-e712-443e-b239-9870ae46e9da)
 
 **Host Dockerd를 향한 DinD 컨테이너 생성 요청 과정)**
-![image](https://github.com/user-attachments/assets/379c05e5-bfe5-4511-8a10-93e86fda5bd1)
-
+![image](https://github.com/user-attachments/assets/fceef5cc-de90-4b7c-a617-f2c91a32a791)
 
 **DinD 컨테이너를 향한 Docker API 요청 과정)**
-![image](https://github.com/user-attachments/assets/bb190753-d300-4363-8a02-eebd0352039e)
+![image](https://github.com/user-attachments/assets/d161667b-1837-4b19-9ed1-409bb1c98368)
 
 
 ## 결과
